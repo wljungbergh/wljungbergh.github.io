@@ -1,7 +1,7 @@
 # Site settings
 title: William Ljungbergh # site title
 description: >- # site description
-  Finished a PhD in perception for autonomous driving and now building something new.
+  Co-founder of Recohere. We turn real-world sensor recordings into interactive, editable simulation for robots and autonomous machines.
 lang: en-US # default lang
 timezone: Asia/Jakarta # set your timezone
 image: assets/img/ogp.png # This image used for Open Graph more info https://ogp.me/
@@ -12,11 +12,7 @@ mode: dark # default theme "dark" | "light"
 author:
   name: William Ljungbergh # author name
   bio: >- # tell to the world
-   Finished a PhD on perception for autonomous driving and now building something new. <br> <br>
-   Formerly @ <a href="https://zenseact.com">Zenseact</a> & <a href="https://liu.se">Linköping University</a>. <br> <br>
-   Shoot me an email if you want to collaborate or jam on ideas 💥
-   <br> <br>
-   Stay connected.
+   Co-founder of <a href="https://recohere.ai">Recohere</a>. Realistic, editable simulation from real-world sensor data, for robotics and autonomy.
   github: wljungbergh # github username
   linkedin: william-ljungbergh
   scholar: RXEPFo0AAAAJ

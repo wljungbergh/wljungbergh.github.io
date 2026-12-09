@@ -35,6 +35,6 @@ authors:
     scholar: SeRMUJwAAAAJs
 arxiv: https://arxiv.org/abs/2404.07762
 code: https://github.com/wljungbergh/NeuroNCAP
-thumbnail: https://atonderski.github.io/assets/img/publication_preview/neuro-ncap.gif
+thumbnail: https://research.zenseact.com/publications/neuro-ncap/assets/animated_overview.gif
 redirect_to: "https://research.zenseact.com/publications/neuro-ncap/"
 ---

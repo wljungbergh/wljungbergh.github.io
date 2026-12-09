@@ -3,15 +3,24 @@ layout: default
 home: true
 ---
 
+<section class="section">
+  <h2 class="section-title">Now</h2>
+  <p>
+    Co-founding <a href="https://recohere.ai">Recohere</a> in Gothenburg. We turn the camera, lidar and radar
+    recordings that robotics and autonomy teams already have into realistic, interactive and editable simulation,
+    used for closed-loop testing, policy training and replaying real field incidents.
+  </p>
+  <p>
+    Before that I did an industrial PhD at Zenseact and Linköping University on data, learning and validation
+    for autonomous driving.
+  </p>
+</section>
 
-<h3 class="posts-item-note" aria-label="Selected publications">Selected publications</h3>
-{% assign publications = site.publications | where_exp: "pub", "pub.selected" | sort: 'selected' %}
-{% for pub in publications %}
-{% include publication_summary.html pub=pub %}
-{% if forloop.last %}
-{% else %}
-<hr>
-{% endif %}
-{% endfor %}
-
-
+<section class="section">
+  <h2 class="section-title">Selected work</h2>
+  {% assign phd = site.publications | where: "thesis", true | sort: 'date' | reverse %}
+  {% for pub in phd %}{% include publication_summary.html pub=pub %}{% endfor %}
+  {% assign publications = site.publications | where_exp: "pub", "pub.selected" | sort: 'selected' %}
+  {% for pub in publications %}{% include publication_summary.html pub=pub %}{% endfor %}
+  <p class="section-more"><a href="/publications/">All publications &rarr;</a></p>
+</section>

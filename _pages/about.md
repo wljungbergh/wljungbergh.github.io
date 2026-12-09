@@ -1,13 +1,13 @@
 ---
-title: Colophon
+title: About
 permalink: /about/
 layout: page
-excerpt: I recently finished my Ph.D. in perception for autonomous driving and am now building something new.
+excerpt: Co-founder of Recohere. Previously a PhD in perception and simulation for autonomous driving.
 comments: false
 education:
   - title: Ph.D. Perception for Autonomous Driving
     location: Linköping University, Linköping, Sweden | Zenseact, Gothenburg, Sweden
-    date: 2022 &mdash; 2024
+    date: 2022 &mdash; 2025
   - title: M.Sc. Systems, Control and Mechatronics
     location: Chalmers University of Technology, Gothenburg, Sweden
     date: 2019 &mdash; 2021
@@ -15,9 +15,14 @@ education:
     location: Chalmers University of Technology, Gothenburg, Sweden
     date: 2015 &mdash; 2018
 experiences:
-  - title: Building something new
-    date: 2024 &mdash; Present
-    description: Currently heads-down building the next thing.
+  - title: Co-founder
+    location: Recohere, Gothenburg, Sweden
+    date: 2025 &mdash; Present
+    description: Co-founded <a href="https://recohere.ai">Recohere</a> together with Adam Tonderski, Carl Lindström, Christoffer Petersson and Georg Hess. We turn real-world sensor recordings into sensor-realistic, interactive and editable worlds for teams building robots and autonomous machines.
+  - title: Industrial Ph.D. Student
+    location: Zenseact, Gothenburg, Sweden
+    date: 2022 &mdash; 2025
+    description: Industrial Ph.D. with Linköping University, working on datasets, perception and neural-rendering-based simulation for closed-loop testing of autonomous driving (ZOD, NeuRAD, NeuroNCAP).
   - title: Deep Learning Engineer
     location: Zenseact, Gothenburg, Sweden
     date: 2021 &mdash; 2022
@@ -32,13 +37,11 @@ experiences:
     description: After my bachelor's degree I moved to the united states and did an internship at Volvo Trucks North America on behalf of XDIN.
 ---
 
-Hello peeps, I recently wrapped up a PhD in perception for autonomous driving and am now building something new. Please find a full list of my publications [here](/publications/).
+Hello peeps! I'm a co-founder of [Recohere](https://recohere.ai), where we capture one reality and simulate the rest: real-world sensor recordings become interactive, editable simulation for robotics and autonomy. Before that I did an industrial PhD at Zenseact and Linköping University. My papers and PhD thesis are [here](/publications/).
 
-# Education
----
+<h2 class="pub-year">Education</h2>
 
 {% include timeline.html events=page.education %}
-# Experience
----
+<h2 class="pub-year">Experience</h2>
 
 {% include timeline.html events=page.experiences %}

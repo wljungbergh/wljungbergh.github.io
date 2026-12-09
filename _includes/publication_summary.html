@@ -1,46 +1,22 @@
 {% assign pub = include.pub %}
-
-<article class="__publication_summary">
-    <div class="__publication_thumbnail_container">
-        <a href="{{ pub.url }}"><img src="{{ pub.thumbnail }}" alt="{{ pub.title | escape }}" class="post-item-image">
-        </a>
-    </div>
-    <div class="__publication_meta_container">
-        <h3>
-            <a href="{{ pub.url }}">{{ pub.title | escape }}</a>
-        </h3>
-        {% if pub.authors %}
-        <p>
-            ✍️
-            {% for author in pub.authors %}
-            {% if author.scholar %}
-            <a href="https://scholar.google.se/citations?user={{ author.scholar }}">
-                {{ author.name}}
-            </a>
-            {% else %}
-            {{ author.name }}
-            {% endif %}
-            {% unless forloop.last %}, {% endunless %}
-            {% endfor %}
-        </p>
-        {% endif %}
-        {% if pub.venue %}
-        <p>
-            🏛️ {{ pub.venue }}
-        </p>
-        {% endif %}
-
-        {% if pub.arxiv %}
-        <p>
-            🔗 <a href="{{ pub.arxiv }}">{{ pub.arxiv }}</a>
-        </p>
-        {% endif %}
-
-
-        {% if pub.extras %}
-        <p>
-            🔥 {{ pub.extras }}
-        </p>
-        {% endif %}
-    </div>
+<article class="pub">
+  <a class="pub-thumb{% if pub.thesis %} pub-thumb--cover{% endif %}" href="{{ pub.url }}" tabindex="-1" aria-hidden="true">
+    {% if pub.thumbnail %}<img src="{{ pub.thumbnail }}" alt="" loading="lazy">{% endif %}
+  </a>
+  <div class="pub-meta">
+    <a class="pub-title" href="{{ pub.url }}">{{ pub.title | escape }}</a>
+    {% if pub.authors %}
+    <p class="pub-authors">
+      {%- for author in pub.authors -%}
+      {%- if author.name == site.author.name -%}<strong>{{ author.name }}</strong>{%- else -%}{{ author.name }}{%- endif -%}
+      {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    {% endif %}
+    <p class="pub-venue">
+      {{ pub.venue }}{% if pub.extras %} &middot; {{ pub.extras }}{% endif %}
+      {% if pub.link %} &middot; <a href="{{ pub.link }}">link</a>{% elsif pub.arxiv %} &middot; <a href="{{ pub.arxiv }}">arXiv</a>{% endif %}
+      {% if pub.code %} &middot; <a href="{{ pub.code }}">code</a>{% endif %}
+    </p>
+  </div>
 </article>
